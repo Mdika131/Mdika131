@@ -16,7 +16,7 @@
 </p>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=BE90FF&center=true&vCenter=true&width=700&lines=Building+apps+and+digital+experiences;Anime+inspired+by+AniGlobe;Creating+projects+with+passion" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=BE90FF&center=true&vCenter=true&width=700&lines=Building+apps+and+digital+experiences;Creating+projects+with+passion" alt="Typing SVG">
 </p>
 
 </div>
