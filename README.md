@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Mdika131 also known as FlyingRaptor, and Three Triangle
+- 👋 Hi, I’m @flyingraptorz also known as Three Triangle
 
 # 📱 Contact Me
 - if you want to contact me:
