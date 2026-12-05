@@ -25,7 +25,7 @@
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,flutter,dart,firebase,git,github&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,nodejs,sqlite,flutter,dart,git,github,vercel,cloudflare&theme=dark)](https://skillicons.dev)
 
 </div>
 
