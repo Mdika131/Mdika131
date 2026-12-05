@@ -13,9 +13,6 @@
   <a href="https://www.youtube.com/@ThreeTriangle">
     <img src="https://img.shields.io/badge/YouTube-Three_Triangle-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
   </a>
-  <a href="https://instagram.com/3_3angle">
-    <img src="https://img.shieldsields.io/badge/Instagram-3_3angle-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
 </p>
 
 <p>
