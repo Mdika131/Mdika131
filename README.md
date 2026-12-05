@@ -1,7 +1,7 @@
 <div align="center">
 
 # 👋 Hi, I'm **Mdika131**
-### Also known as **@FlyingRaptorz** — Three Triangle
+### Also known as **FlyingRaptorz** — Three Triangle
 
 <p>
   <a href="https://github.com/Mdika131">
@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/YouTube-Three_Triangle-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
   </a>
   <a href="https://instagram.com/3_3angle">
-    <img src="https://img.shields.io/badge/Instagram-3_3angle-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+    <img src="https://img.shieldsields.io/badge/Instagram-3_3angle-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
 </p>
 
@@ -37,10 +37,10 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mdika131/AniGlobe">🌐 AniGlobe</a></h3>
+      <h3><a href="https://github.com/AniGlobe/AniGlobe">🌐 AniGlobe</a></h3>
       <p>A project focused on anime discovery and exploration.</p>
       <p>
-        <a href="https://github.com/Mdika131/AniGlobe"><img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View AniGlobe"></a>
+        <a href="https://github.com/AniGlobe/AniGlobe"><img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View AniGlobe"></a>
       </p>
     </td>
     <td width="50%" valign="top">
